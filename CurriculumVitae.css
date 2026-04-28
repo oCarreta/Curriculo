@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eee;
+}
+
+.container {
+  display: flex;
+  max-width: 1000px;
+  margin: 20px auto;
+  background: rgb(242, 220, 255);
+}
+
+/* LADO ESQUERDO */
+.left {
+  background: #4f0572;
+  color: white;
+  width: 30%;
+  padding: 20px;
+}
+
+.left h2 {
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+.left p {
+  font-size: 13px;
+}
+/* =-=-=-=-=-=-=-=-= */
+
+/* BARRAS */
+.barra {
+  margin: 10px 0;
+}
+
+.nivel {
+  background: #312b33;
+  height: 6px;
+  border-radius: 10px;
+}
+
+.fill {
+  background: rgb(191, 43, 236);
+  height: 6px;
+  border-radius: 10px;
+}
+/* =-=-=-=-=-=-=-=-= */
+
+/* LADO DIREITO */
+.right {
+  width: 70%;
+  padding: 30px;
+}
+
+header h3 {
+  color: rgb(0, 0, 0);
+}
+
+.contato p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+/* =-=-=-=-=-=-=-=-= */
+
+/* SEÇÕES */
+section {
+  margin-top: 30px;
+}
+
+section h2 {
+  color: #000000;
+  letter-spacing: 3px;
+  font-size: 16px;
+}
+
+/* =-=-=-=-=-=-=-=-= */
+
+/* FLEX INTERNO */
+.item {
+  display: flex;
+  margin: 15px 0;
+}
+
+.item span {
+  width: 80px;
+  color: gray;
+}
+/* =-=-=-=-=-=-=-=-= */
+
+/* RESPONSIVIDADE TESTETESTE */
+@media (max-width: 768px) {
+
+  .container {
+    flex-direction: column; /* empilha tudo */
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+
+  .right {
+    padding: 20px;
+  }
+
+  .item {
+    flex-direction: column;
+  }
+
+  /*.item span {
+    margin-bottom: 5px;
+  }*/
+
+  header h1 {
+    font-size: 22px;
+  }
+
+}
+/* =-=-=-=-=-=-=-=-= */
